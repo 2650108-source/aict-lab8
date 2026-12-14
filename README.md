@@ -18,4 +18,4 @@ This repository demonstrates Git installation and configuration, repository init
 ## Git workflow
 Changes are saved with commits. Feature branches are merged into `main`. The `add-footer` branch is prepared for a GitHub Pull Request.
 
-Student: Hooria Atif (BSAI Section A)
+Student: Hooria Atif (BSAI)
