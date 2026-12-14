@@ -1,0 +1,36 @@
+AICT LAB 8 — READY PROJECT
+Student: Hooria Atif
+Registration number: 2650108
+GitHub username: 2650108-source
+GitHub email configured in this repository: 2650108@students.au.edu.pk
+
+IMPORTANT:
+This folder is already a local Git repository with commits and branches.
+Do not run git init again.
+
+NEXT STEPS:
+1. Extract this ZIP to a normal folder on your computer.
+2. Open Git Bash inside the extracted aict-lab8 folder.
+3. Confirm: git status
+4. Create an EMPTY public GitHub repository named aict-lab8. Do not add a README, .gitignore, or license.
+5. Connect it:
+   git remote add origin https://github.com/2650108-source/aict-lab8.git
+6. Push main:
+   git push -u origin main
+7. Push the Pull Request branch:
+   git push -u origin add-footer
+8. Open https://github.com/2650108-source/aict-lab8
+   GitHub should offer Compare & pull request for add-footer.
+9. Create a Pull Request titled: Add footer
+10. Click Merge pull request, then Confirm merge.
+11. Update your local main:
+    git switch main
+    git pull origin main
+12. Capture the required screenshots:
+    - Git Bash: git log --oneline --graph --all
+    - GitHub: the merged Pull Request page
+
+If GitHub says origin already exists:
+   git remote set-url origin https://github.com/2650108-source/aict-lab8.git
+
+The GitHub push and Pull Request must be completed while signed in to your own GitHub account.
